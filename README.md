@@ -1,11 +1,11 @@
 # Blaze & Bun
 
-A flame-grilled burger restaurant website — browsing, ordering, and a basic account system (login/register, OTP verification, order placement).
+A flame-grilled burger restaurant website: browsing, ordering, and a basic account system (login/register, OTP verification, order placement).
 
 ## Stack
 
 - PHP 8+ (no framework)
-- SQLite via PDO (zero-config — schema + seed data are created automatically on first run)
+- SQLite via PDO (zero-config , schema + seed data are created automatically on first run)
 - Plain HTML/CSS/JS front end
 
 ## Requirements
