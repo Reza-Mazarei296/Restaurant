@@ -1,0 +1,33 @@
+# Database (local SQLite file + seed/admin data, regenerated automatically on first run)
+database/*.sqlite
+database/*.sqlite-journal
+
+# Runtime logs / OTP codes (plaintext, must never be public)
+storage/*
+
+# AI tooling (not part of the site)
+.claude/
+.agent-stack/
+CLAUDE.md
+
+# Font Awesome Pro — licensed, paid kit; do not redistribute.
+# Serve icons from your own licensed CDN/account instead, or trim this
+# down to only the handful of files the site actually references.
+assets/Fonts/FontAwesome.Pro.7.0.0/
+
+# Secrets / environment config (none committed yet, but just in case)
+.env
+.env.*
+
+# Dependency directories (not currently used, ignored defensively)
+/vendor/
+/node_modules/
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
